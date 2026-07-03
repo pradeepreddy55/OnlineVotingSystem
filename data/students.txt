@@ -1,0 +1,3 @@
+3,hari,cse,4,hari,Hari@123,dog name,bittu
+1,pradeep,ece,3,pradeep,Pradeep@123,favourite color,green
+2,akhil,cse,3,akhil,Akhil@123,dog name,max
